@@ -1,0 +1,9 @@
+Upload the contents of this folder to the root of your GitHub repo.
+
+Do not upload the outer folder itself.
+
+After upload:
+1. Commit changes
+2. Wait for Netlify deploy
+3. Open the live site
+4. Hard refresh with Cmd Shift R
